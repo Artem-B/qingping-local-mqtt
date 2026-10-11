@@ -2,16 +2,19 @@
 version: 2
 updates:
   - package-ecosystem: "devcontainers"
+    open-pull-requests-limit: 0
     directory: "/"
     schedule:
       interval: "daily"
 
   - package-ecosystem: "github-actions"
+    open-pull-requests-limit: 0
     directory: "/"
     schedule:
       interval: "daily"
 
   - package-ecosystem: "pip"
+    open-pull-requests-limit: 0
     directory: "/"
     schedule:
       interval: "daily"
